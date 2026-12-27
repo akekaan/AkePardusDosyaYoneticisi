@@ -1,3 +1,5 @@
+![Ekran görüntüsü](ekran.png)
+
 # AkePardus Dosya Yöneticisi
 
 Pardus ve diğer Linux dağıtımları için iki panelli, sekmeli dosya yöneticisi (Python + PyQt6).
